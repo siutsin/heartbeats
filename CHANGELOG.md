@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.218.18](https://github.com/siutsin/heartbeats/compare/v0.218.17...v0.218.18) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update kubernetes monorepo to v0.37.4 ([#789](https://github.com/siutsin/heartbeats/issues/789)) ([21339f8](https://github.com/siutsin/heartbeats/commit/21339f81a1eae8aa052f59fbb6930a26b4a80aae))
+
 ## [0.218.17](https://github.com/siutsin/heartbeats/compare/v0.218.16...v0.218.17) (2026-11-28)
 
 
