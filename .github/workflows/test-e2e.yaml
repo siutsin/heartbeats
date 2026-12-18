@@ -18,6 +18,8 @@ on:
       - "**/Dockerfile"
       - .github/workflows/**
 
+permissions: {}
+
 jobs:
   test-e2e:
     runs-on: ubuntu-latest
