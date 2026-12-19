@@ -14,7 +14,7 @@ on:
       - Makefile
       - PROJECT
       - config/**
-      - .mise.toml
+      - mise.toml
       - "**/Dockerfile"
       - .github/workflows/**
 
