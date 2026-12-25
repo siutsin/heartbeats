@@ -46,7 +46,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup mise
-        uses: siutsin/actions/setup-mise@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036
+        uses: siutsin/actions/setup-mise@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036 # setup-mise/v1.0.0
         with:
           install_args: hadolint
 

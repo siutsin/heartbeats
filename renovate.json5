@@ -43,6 +43,11 @@
       semanticCommitType: 'ci', // Action-only weeks must not ship
     },
     {
+      // Each action has its own tags, such as setup-mise/v1.0.0.
+      matchPackageNames: ['siutsin/actions'],
+      versioning: 'regex:^(?<compatibility>.+)/v(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$',
+    },
+    {
       // Vulnerability fixes ship at once. The age wait stays for all other updates.
       matchJsonata: [
         '$exists(vulnerabilityFixVersion) or $exists(isVulnerabilityAlert)',
