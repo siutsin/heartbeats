@@ -16,4 +16,4 @@ jobs:
     permissions: {}
     steps:
       - name: Conventional PR title
-        uses: siutsin/actions/conventional-pr-title@e59be178de68146976886046eb3ec2d6618b015d5cd78c8243795506038973af
+        uses: siutsin/actions/conventional-pr-title@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036
