@@ -6,11 +6,8 @@ on:
       - master
     paths:
       - '.github/workflows/**'
+  # No filter: zizmor is a required check, so it must report on every PR.
   pull_request:
-    branches:
-      - "**"
-    paths:
-      - '.github/workflows/**'
 
 permissions: {}
 
