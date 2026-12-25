@@ -19,4 +19,4 @@ jobs:
       security-events: write
     steps:
       - name: Zizmor scan
-        uses: siutsin/actions/zizmor-scan@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036
+        uses: siutsin/actions/zizmor-scan@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036 # zizmor-scan/v1.0.0

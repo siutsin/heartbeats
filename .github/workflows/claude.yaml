@@ -25,7 +25,7 @@ jobs:
       pull-requests: write
     steps:
       - name: Claude review
-        uses: siutsin/actions/claude-review@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036
+        uses: siutsin/actions/claude-review@c9835afcb5408558075a38acfb0900dfa5f522d990681e7d384871f29801e036 # claude-review/v1.0.0
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           instructions: |
