@@ -56,6 +56,17 @@ jobs:
         id: build
         uses: siutsin/actions/build-image@e38a25b0ffc1093a62309bc9bc84fa7a388b6911346466de1580827b6a2449a8 # build-image/v1.0.0
 
+      - name: Verify the arm64 manager binary
+        if: github.event_name == 'pull_request'
+        env:
+          ARCHIVE: ${{ steps.build.outputs.archive }}
+        run: |
+          dir="$RUNNER_TEMP/arm64-image"
+          skopeo --override-arch arm64 copy "oci-archive:$ARCHIVE" "dir:$dir"
+          layer=$(jq -r '.layers[-1].digest | sub("^sha256:"; "")' "$dir/manifest.json")
+          tar -xOf "$dir/$layer" manager > "$RUNNER_TEMP/manager"
+          readelf -h "$RUNNER_TEMP/manager" | grep 'Machine:.*AArch64'
+
       - name: Upload the scanned archive
         if: github.event_name != 'pull_request'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

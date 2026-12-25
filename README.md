@@ -163,6 +163,8 @@ The operator provides detailed error messages for troubleshooting:
 
 ## Development
 
+If the image scan blocks a release, merge the dependency update as `fix:` to publish a new release.
+
 ### Development Prerequisites
 
 - Go 1.24+
