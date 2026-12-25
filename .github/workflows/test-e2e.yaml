@@ -40,12 +40,7 @@ jobs:
           cache: false
 
       - name: Setup mise
-        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
-        with:
-          cache: false
-
-      - name: Install kind
-        run: mise install kind
+        uses: siutsin/actions/setup-mise@e59be178de68146976886046eb3ec2d6618b015d5cd78c8243795506038973af
 
       - name: Verify kind installation
         run: kind version
