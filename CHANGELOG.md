@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.218.19](https://github.com/siutsin/heartbeats/compare/v0.218.18...v0.218.19) (2026-12-26)
+
+
+### Bug Fixes
+
+* correct the required Go version ([#816](https://github.com/siutsin/heartbeats/issues/816)) ([72e13c8](https://github.com/siutsin/heartbeats/commit/72e13c8a03bdc44aae93992538f0f9067a0ae819))
+
 ## [0.218.18](https://github.com/siutsin/heartbeats/compare/v0.218.17...v0.218.18) (2026-12-14)
 
 
