@@ -167,7 +167,7 @@ If the image scan blocks a release, merge the dependency update as `fix:` to pub
 
 ### Development Prerequisites
 
-- Go 1.24+
+- Go 1.27+
 - Docker
 - Kind (for local testing)
 - kubectl
