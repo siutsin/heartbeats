@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.218.20](https://github.com/siutsin/heartbeats/compare/v0.218.19...v0.218.20) (2026-12-29)
+
+
+### Bug Fixes
+
+* read Secrets without the cache ([#829](https://github.com/siutsin/heartbeats/issues/829)) ([e897af4](https://github.com/siutsin/heartbeats/commit/e897af4287981a0ada38567996ea1631b1fb8ff6))
+
 ## [0.218.19](https://github.com/siutsin/heartbeats/compare/v0.218.18...v0.218.19) (2026-12-26)
 
 
